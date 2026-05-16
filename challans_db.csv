@@ -1,0 +1,10 @@
+challan_id,vehicle_number,violation_type,fine_amount,date,time,screenshot_path,challan_status
+TVC-20260422-163331-003290,TN 09 BJ 4054,No Helmet,500,2026-04-22,16:33:31,C:\Users\DELL\Downloads\theme_fixed\theme\traffic_violation_system\screenshots\violation_20260422_163330_981179.jpg,Challan Raised
+TVC-0005,TN 09 BT 9721,No Helmet,500,2026-04-21,22:42:06,C:\Users\DELL\Downloads\traffic_violation_system_ui_fixed\traffic_violation_system\screenshots\violation_20260421_224205_994130.jpg,Challan Raised
+TVC-0027,AP 09 BC 7556,Triple Riding,1000,2026-04-22,09:57:06,C:\Users\DELL\Downloads\traffic_violation_system_ui_fixed\traffic_violation_system\screenshots\violation_20260422_095706_719313.jpg,Challan Raised
+TVC-20260423-124327-156537,AP 09 BC 7556,Triple Riding,1000,2026-04-23,12:43:27,C:\Users\DELL\Downloads\theme_fixed\theme\traffic_violation_system\screenshots\violation_20260423_124327_146106.jpg,Challan Raised
+TVC-20260423-130950-150042,Plate Not Detected,No Helmet,500,2026-04-23,13:09:50,C:\Users\DELL\Downloads\theme_fixed\theme\traffic_violation_system\screenshots\violation_20260423_130950_126682.jpg,Challan Raised
+TVC-20260429-143526-838596,AP 09 BC 7556,Triple Riding,1000,2026-04-29,14:35:26,C:\Users\DELL\Downloads\theme_fixed\theme\traffic_violation_system\screenshots\violation_20260429_143526_827046.jpg,Challan Raised
+TVC-20260429-144820-723204,MH 02 BA 4563,No Helmet,500,2026-04-29,14:48:20,C:\Users\DELL\Downloads\theme_fixed\theme\traffic_violation_system\screenshots\violation_20260429_144820_711237.jpg,Challan Raised
+TVC-20260515-190549-933539,Plate Not Detected,No Helmet,500,2026-05-15,19:05:49,C:\Users\DELL\Downloads\projects\theme_fixed\theme\traffic_violation_system\screenshots\violation_20260515_190549_912984.jpg,Challan Raised
+TVC-0011,TN 09 BT 9721,No Helmet,500,2026-04-21,22:42:31,C:\Users\DELL\Downloads\traffic_violation_system_ui_fixed\traffic_violation_system\screenshots\violation_20260421_224231_742568.jpg,Challan Raised

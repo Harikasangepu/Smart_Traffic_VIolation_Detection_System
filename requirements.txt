@@ -1,0 +1,21 @@
+# Core
+streamlit>=1.32.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+Pillow>=10.2.0
+pandas>=2.2.0
+
+# ML
+ultralytics>=8.2.0
+torch>=2.2.0
+torchvision>=0.17.0
+
+# OCR (optional — app works without it)
+easyocr>=1.7.1
+
+# PDF challan (optional)
+reportlab>=4.1.0
+
+# DB (optional)
+mysql-connector-python>=8.3.0
+python-dateutil>=2.9.0

@@ -1,0 +1,5 @@
+# Place your custom model files here:
+#   helmet_detector.pt   – YOLOv8 fine-tuned helmet detector
+#   plate_detector.pt    – YOLOv8 number-plate detector
+#
+# Both files are OPTIONAL. The app runs in demo mode without them.
